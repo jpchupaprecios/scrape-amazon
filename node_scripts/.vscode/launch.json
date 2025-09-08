@@ -1,0 +1,27 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "node",
+            "request": "launch",
+            "name": "Scraper Products Debug",
+            "skipFiles": [
+                "<node_internals>/**"
+            ],
+            "program": "${workspaceFolder}/maxSpeed/stress-test-pdp-amazon.js",
+            "args": [
+                "--gtId=0",
+                "--fromDb=true",
+                "--headless=true",
+                "--maxRetries=1",
+                "--browsers=1",
+                "--clean=1",
+                "--concurrency=25",
+                "--limit=200000",
+
+                "--asin=B0BTTZFQTP",
+                "--timeout=60000"
+            ]
+        }
+    ]
+}
